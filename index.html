@@ -21,114 +21,39 @@
     <header id="navbar"></header>
 
     <main>
-      <section class="hero" id="home">
-        <!-- Ripple background (src/hero/magic-rings.js). Lives in the hero only. -->
-        <div class="hero-rings" id="hero-rings" aria-hidden="true"></div>
-
-        <div class="hero-copy">
-          <p class="hero-eyebrow">
-            <span>Powered with</span>
-            <span class="lusion-wordmark" data-wordmark role="img" aria-label="Lusion">Lusion</span>
-            <span>Artificial Intelligence</span>
+      <section id="home" class="hero">
+        <canvas id="magic-rings" aria-hidden="true"></canvas>
+        <div class="hero-content">
+          <p class="powered-by">
+            Powered with
+            <span class="powered-logo">
+              <img src="/images/logo.svg" alt="" />
+              <strong>Lusion</strong>
+            </span>
+            Artificial Intelligence
           </p>
           <h1>
-            <span class="h1-light">All in One Platform for</span>
-            <span class="h1-bold">Weight Lifters &amp; Coaches</span>
+            <span class="line">All in One Platform for</span>
+            <strong class="line">Weight Lifters &amp; Coaches</strong>
           </h1>
-        </div>
-
-        <!-- The mascot stands here, then flies to the bottom-right corner as you scroll (src/mascot/) -->
-        <div class="mascot-slot">
           <div id="mascot-anchor" class="mascot-anchor" aria-hidden="true"></div>
         </div>
       </section>
 
-      <!-- Top Features: carousel (src/features.js, content in src/features-data.js) -->
-      <section class="features" id="features" aria-labelledby="features-title">
-        <header class="features-head">
-          <h2 id="features-title">Top Features</h2>
-          <p class="features-sub">Curated with Olympic Weightlifting Standards</p>
-        </header>
-
-        <div class="fc" id="fc" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Top features">
-          <div class="fc-track" id="fc-track"></div>
-        </div>
-
-        <div class="fc-caption" id="fc-caption" aria-live="polite">
-          <!-- Same glass layers that src/glass-button.js builds, written out so the title is not a button -->
-          <div class="glass-button-wrap fc-title-wrap">
-            <div class="glass-button btn-primary fc-title" id="fc-title">
-              <span class="glass-button-text"><span class="fc-title-text" id="fc-title-text">Realtime AI Feedbacks</span></span>
-            </div>
-            <div class="glass-button-shadow" aria-hidden="true"></div>
-          </div>
-          <p class="fc-desc" id="fc-desc">Lusion Artificial Intelligence Tracking with Pose Landmarker</p>
-        </div>
+      <section id="features" class="home-section">
+        <p class="section-kicker">Train smarter</p>
+        <h2>Feedback that follows every lift.</h2>
+        <p>Real-time form coaching for lifters and clear progress insights for coaches.</p>
       </section>
-
-      <!-- Pricing: "Choose Your Plan" (src/pricing.js + src/styles/pricing.css) -->
-      <section class="pricing" id="pricing" aria-labelledby="pricing-title">
-        <header class="pricing-head">
-          <h2 id="pricing-title">Choose Your Plan</h2>
-          <p class="pricing-sub">Upgrade with Pro</p>
-        </header>
-
-        <div class="pc-grid">
-          <!-- FREE -->
-          <article class="pc pc--free" style="--d: 0" aria-labelledby="pc-free-name">
-            <div class="pc-float">
-              <div class="pc-card">
-                <div class="pc-face" aria-hidden="true"></div>
-                <div class="pc-inner">
-                  <div class="pc-top">
-                    <h3 class="pc-name" id="pc-free-name">Free</h3>
-                    <span class="pc-badge">Active</span>
-                  </div>
-                  <p class="pc-price"><span class="pc-amt">$0</span><span class="pc-per">/month</span></p>
-                  <ul class="pc-list">
-                    <li><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7 12h9m-3.5-4 4 4-4 4"/></svg><span>Limited Experience</span></li>
-                    <li><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7 12h9m-3.5-4 4 4-4 4"/></svg><span>Limited Access to Lusion AI</span></li>
-                  </ul>
-                  <div class="pc-actions">
-                    <button type="button" class="btn pc-btn-silver" aria-disabled="true">Current Plan</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- PRO (gold animated stroke; hovering it makes the corner mascot's eyes spin as stars) -->
-          <article class="pc pc--pro" style="--d: 1" aria-labelledby="pc-pro-name">
-            <div class="pc-float">
-              <div class="pc-card">
-                <div class="pc-face" aria-hidden="true"></div>
-                <div class="pc-inner">
-                  <div class="pc-top">
-                    <h3 class="pc-name" id="pc-pro-name">Pro</h3>
-                  </div>
-                  <p class="pc-price"><span class="pc-amt">$10</span><span class="pc-per">/month</span></p>
-                  <ul class="pc-list">
-                    <li><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7 12h9m-3.5-4 4 4-4 4"/></svg><span>Access to 100% Pro Features</span></li>
-                    <li><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7 12h9m-3.5-4 4 4-4 4"/></svg><span>Unlimited Lusion AI Experience</span></li>
-                    <li><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7 12h9m-3.5-4 4 4-4 4"/></svg><span>Unlimited Lusion AI Experience</span></li>
-                  </ul>
-                  <div class="pc-actions">
-                    <a class="btn btn-primary" href="/signup.html">Upgrade Plan</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
+      <section id="pricing" class="home-section home-section--tint">
+        <p class="section-kicker">Simple plans</p>
+        <h2>Choose the support that fits your training.</h2>
+        <p>Start with the tools you need today and grow with your training.</p>
       </section>
-
-      <!-- About us: "Meet Team Tesera" (src/about.js + src/profile-card.js, styles in src/styles/about.css) -->
-      <section class="about" id="about" aria-labelledby="about-title">
-        <header class="about-head">
-          <h2 id="about-title">Meet Team Tesera</h2>
-          <p class="about-sub">Built for Spirit X 2.0 Hackathon</p>
-        </header>
-        <div class="about-grid" id="about-grid"><!-- profile cards are mounted here by src/about.js --></div>
+      <section id="about" class="home-section">
+        <p class="section-kicker">About Lusion</p>
+        <h2>Built around better movement.</h2>
+        <p>Lusion brings intelligent feedback into the moments that matter most.</p>
       </section>
     </main>
 
@@ -139,10 +64,8 @@
     </footer>
 
     <script type="module" src="/src/nav-init.js"></script>
-    <script type="module" src="/src/hero-init.js"></script>
-    <script type="module" src="/src/features.js"></script>
-    <script type="module" src="/src/pricing.js"></script>
-    <script type="module" src="/src/about.js"></script>
+    <script type="module" src="/src/magic-rings.js"></script>
+    <script type="module" src="/src/home-init.js"></script>
     <script type="module" src="/src/mascot-init.js"></script>
   </body>
 </html>
